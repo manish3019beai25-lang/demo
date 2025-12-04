@@ -1,0 +1,141 @@
+        .bottom-row {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef1f5; 
+            margin: 0;
+            padding: 20px;
+        }
+
+
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* The Top Row: Holds Sidebar (Left) and Content (Right) */
+        .top-row {
+            display: flex;
+            gap: 20px; /* The precise gap between left and right columns */
+            align-items: flex-start; /* Ensures boxes don't stretch weirdly */
+        }
+
+        /* LEFT COLUMN: Width fixed to 30% to look like a sidebar */
+        .left-sidebar {
+            flex: 0 0 30%; /* Grows 0, Shrinks 0, Basis 30% */
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* Gap between Profile and Social box */
+        }
+
+        /* RIGHT COLUMN: Takes up remaining space (70%) */
+        .right-content {
+            flex: 1;
+        }
+
+        /* FOOTER: Full width at the bottom */
+        .bottom-row {
+            margin-top: 20px;
+        }
+
+        /* SHARED STYLES FOR ALL BOXES */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px; /* Softer corners */
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border: 1px solid #e0e0e0; /* Subtle border */
+        }
+
+        /* --- PROFILE CARD STYLES --- */
+        .profile-card {
+            text-align: center;
+            background: #eef5ff; /* Slight blue tint inside card like image header */
+        }
+        .profile-img-container {
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 10px auto;
+            border-radius: 50%;
+            background: #c48b44; /* Brownish background behind icon */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .profile-img-container img {
+            width: 60px;
+        }
+        .btn-blue {
+            background-color: #0033cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        /* --- SOCIAL CARD STYLES --- */
+        .social-card h3 {
+            margin-top: 0;
+            color: #555;
+        }
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+        .social-icons img {
+            width: 32px;
+            height: 32px;
+            cursor: pointer;
+        }
+
+        /* --- MOVIE LIST STYLES --- */
+        .movies-card h2 {
+            margin-top: 0;
+            color: #555;
+            font-family: 'Times New Roman', serif; /* Serif font for headers */
+            margin-bottom: 20px;
+        }
+        .movie-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .movie-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .movie-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .movie-text h4 {
+            margin: 0 0 5px 0;
+            font-size: 16px;
+            color: #333;
+        }
+        .movie-text p {
+            margin: 0;
+            font-size: 13px;
+            color: #777;
+            line-height: 1.4;
+        }
+
+        /* --- FOOTER STYLES --- */
+        .footer-card h3 {
+            margin-top: 0;
+            color: #555;
+            font-family: 'Times New Roman', serif;
+        }
+        .footer-card p {
+            color: #777;
+            font-size: 14px;
+        }
